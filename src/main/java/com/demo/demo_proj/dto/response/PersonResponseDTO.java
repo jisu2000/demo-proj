@@ -13,6 +13,4 @@ public class PersonResponseDTO {
     private Long id;
     private String name;
     private String email;
-    private String merge;
-    private String test="Jisu";
 }
