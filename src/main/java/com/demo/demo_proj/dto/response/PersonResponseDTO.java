@@ -14,5 +14,5 @@ public class PersonResponseDTO {
     private String name;
     private String email;
     private String merge;
-    private String test;
+    private String test="Bang";
 }
